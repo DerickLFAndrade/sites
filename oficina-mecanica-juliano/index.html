@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oficina Mecânica Juliano | Serra - ES</title>
+<meta name="description" content="Oficina Mecânica Juliano em Serra-ES. Mecânica de confiança para o seu carro rodar tranquilo. Fale pelo WhatsApp (27) 99238-2023.">
+<meta property="og:title" content="Oficina Mecânica Juliano | Serra - ES">
+<meta property="og:description" content="Mecânica de confiança para o seu carro rodar tranquilo.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=1200&q=70&auto=format&fit=crop">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--cor:#f2b705;--fundo:#0f1720;--texto:#eef2f6;--card:#18232f}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--fundo);color:var(--texto);line-height:1.6}
+h1,h2,h3,.logo{font-family:'Barlow Condensed', sans-serif;line-height:1.15}
+a{color:inherit}
+.demo{background:var(--cor);color:#111;text-align:center;font-size:13px;padding:6px 12px;font-weight:600}
+header{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:14px 5vw;background:rgba(10,10,10,.85);backdrop-filter:blur(8px)}
+.logo{font-size:22px;letter-spacing:.5px;text-decoration:none}
+nav a{margin-left:22px;text-decoration:none;font-size:15px;opacity:.85}
+nav a:hover{color:var(--cor);opacity:1}
+.hero{min-height:82vh;display:flex;align-items:center;padding:0 5vw;color:#fff;
+ background:linear-gradient(90deg,rgba(0,0,0,.82),rgba(0,0,0,.35)),url('https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=1800&q=70&auto=format&fit=crop') center/cover}
+.hero div{max-width:640px}
+.badge{display:inline-block;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);padding:6px 14px;border-radius:99px;font-size:14px;margin-bottom:18px}
+.hero h1{font-size:clamp(40px,7vw,76px);margin-bottom:14px}
+.hero p{font-size:19px;opacity:.9;margin-bottom:30px}
+.btn{display:inline-flex;gap:10px;align-items:center;background:var(--cor);color:#111;font-weight:700;padding:15px 26px;border-radius:10px;text-decoration:none;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.out{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.6);margin-left:10px}
+section{padding:90px 5vw}
+.tit{text-align:center;max-width:640px;margin:0 auto 46px}
+.tit small{color:var(--cor);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:13px}
+.tit h2{font-size:clamp(30px,4vw,44px);margin-top:6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;max-width:1100px;margin:auto}
+.card{background:var(--card);padding:28px;border-radius:14px;border:1px solid rgba(255,255,255,.07)}
+.card .ic{font-size:32px;margin-bottom:10px}
+.card h3{font-size:22px;margin-bottom:6px}
+.card p{opacity:.75;font-size:15px}
+.sobre{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;max-width:1100px;margin:auto}
+.sobre img{width:100%;border-radius:16px;aspect-ratio:4/3;object-fit:cover}
+.sobre h2{font-size:clamp(30px,4vw,42px);margin-bottom:16px}
+.sobre p{opacity:.85;margin-bottom:22px}
+.nums{display:flex;gap:34px}
+.nums b{display:block;font-size:34px;color:var(--cor);font-family:'Barlow Condensed', sans-serif}
+.nums span{font-size:14px;opacity:.7}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;max-width:1200px;margin:auto}
+.gal img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:12px}
+.local{display:grid;grid-template-columns:1fr 1.3fr;gap:36px;max-width:1100px;margin:auto;align-items:center}
+.local iframe{width:100%;height:340px;border:0;border-radius:16px}
+.local h2{font-size:36px;margin-bottom:14px}
+.local p,.unid li{margin-bottom:10px;opacity:.85;list-style:none}
+.cta{text-align:center;background:var(--cor);color:#111}
+.cta h2{font-size:clamp(28px,4vw,42px);margin-bottom:10px}
+.cta .btn{background:#111;color:#fff;margin-top:20px}
+footer{text-align:center;padding:30px;font-size:13px;opacity:.6}
+.zap{position:fixed;right:20px;bottom:20px;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.3);z-index:20}
+@media(max-width:800px){nav{display:none}.sobre,.local{grid-template-columns:1fr}.gal{grid-template-columns:1fr 1fr}.btn.out{margin:12px 0 0}section{padding:64px 6vw}}
+</style>
+</head>
+<body>
+<div class="demo">Prévia de site criada para Oficina Mecânica Juliano — modelo demonstrativo</div>
+<header>
+ <a class="logo" href="#">Oficina Mecânica Juliano</a>
+ <nav><a href="#servicos">Serviços</a><a href="#sobre">Sobre</a><a href="#fotos">Fotos</a><a href="#local">Onde estamos</a></nav>
+</header>
+
+<section class="hero">
+ <div>
+  <span class="badge">⭐ 5,0 no Google · 107 avaliações</span>
+  <h1>Oficina Mecânica Juliano</h1>
+  <p>Reparação Automotiva</p>
+  <a class="btn" href="https://wa.me/5527992382023?text=Ol%C3%A1%21%20Vi%20o%20site%20e%20gostaria%20de%20um%20or%C3%A7amento%20para%20o%20meu%20carro." target="_blank">💬 Pedir orçamento no WhatsApp</a>
+  <a class="btn out" href="#servicos">Ver serviços</a>
+ </div>
+</section>
+
+<section id="servicos">
+ <div class="tit"><small>Serviços</small><h2>O que fazemos</h2></div>
+ <div class="grid"><div class="card"><div class="ic">🔧</div><h3>Mecânica geral</h3><p>Motor, câmbio e manutenção preventiva.</p></div><div class="card"><div class="ic">🛞</div><h3>Suspensão e freios</h3><p>Segurança em primeiro lugar.</p></div><div class="card"><div class="ic">🛢️</div><h3>Troca de óleo</h3><p>Óleo e filtros certos para o seu motor.</p></div><div class="card"><div class="ic">⚡</div><h3>Parte elétrica</h3><p>Bateria, alternador, partida e luzes.</p></div><div class="card"><div class="ic">❄️</div><h3>Ar-condicionado</h3><p>Higienização, carga de gás e reparos.</p></div><div class="card"><div class="ic">🧰</div><h3>Revisão completa</h3><p>Checklist antes de viajar.</p></div></div>
+</section>
+
+<section id="sobre" style="background:var(--card)">
+ <div class="sobre">
+  <img loading="lazy" src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=900&q=70&auto=format&fit=crop" alt="">
+  <div>
+   <h2>Sobre a Oficina Mecânica Juliano</h2>
+   <p>Diagnóstico honesto, orçamento antes de mexer e serviço bem feito. Seu carro em boas mãos, com transparência do início ao fim.</p>
+   <div class="nums">
+    <div><b>5,0★</b><span>nota no Google</span></div>
+    <div><b>107</b><span>avaliações de clientes</span></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="fotos">
+ <div class="tit"><small>Galeria</small><h2>Nosso trabalho</h2></div>
+ <div class="gal"><img loading="lazy" src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=700&q=70&auto=format&fit=crop" alt=""><img loading="lazy" src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?w=700&q=70&auto=format&fit=crop" alt=""><img loading="lazy" src="https://images.unsplash.com/photo-1580273916550-e323be2ae537?w=700&q=70&auto=format&fit=crop" alt=""><img loading="lazy" src="https://images.unsplash.com/photo-1517524008697-84bbe3c3fd98?w=700&q=70&auto=format&fit=crop" alt=""></div>
+</section>
+
+<section id="local" style="background:var(--card)">
+ <div class="local">
+  <div>
+   <h2>Onde estamos</h2>
+   <p>📍 Av. Turmalina, 119 - Nova Carapina II, Serra - ES</p>
+   <p>📞 <a href="https://wa.me/5527992382023?text=Ol%C3%A1%21%20Vi%20o%20site%20e%20gostaria%20de%20um%20or%C3%A7amento%20para%20o%20meu%20carro." target="_blank">(27) 99238-2023</a> (WhatsApp)</p>
+   <a class="btn" href="https://wa.me/5527992382023?text=Ol%C3%A1%21%20Vi%20o%20site%20e%20gostaria%20de%20um%20or%C3%A7amento%20para%20o%20meu%20carro." target="_blank">💬 Chamar no WhatsApp</a>
+  </div>
+  <iframe loading="lazy" src="https://maps.google.com/maps?q=Oficina%20Mec%C3%A2nica%20Juliano%2C%20Av.%20Turmalina%2C%20119%20-%20Nova%20Carapina%20II%2C%20Serra%20-%20ES&output=embed" title="Mapa"></iframe>
+ </div>
+</section>
+
+<section class="cta">
+ <h2>Bora resolver isso hoje?</h2>
+ <p>Chama a gente no WhatsApp e fale direto com a equipe.</p>
+ <a class="btn" href="https://wa.me/5527992382023?text=Ol%C3%A1%21%20Vi%20o%20site%20e%20gostaria%20de%20um%20or%C3%A7amento%20para%20o%20meu%20carro." target="_blank">💬 Pedir orçamento no WhatsApp</a>
+</section>
+
+<footer>© 2026 Oficina Mecânica Juliano · Serra - ES · Site modelo por Derick</footer>
+<a class="zap" href="https://wa.me/5527992382023?text=Ol%C3%A1%21%20Vi%20o%20site%20e%20gostaria%20de%20um%20or%C3%A7amento%20para%20o%20meu%20carro." target="_blank" aria-label="WhatsApp"><svg width="32" height="32" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.7-.1 1.3z"/></svg></a>
+</body>
+</html>

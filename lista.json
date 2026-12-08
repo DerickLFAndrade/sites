@@ -1,0 +1,52 @@
+[
+ {
+  "nome": "Barbearia Gilvan Silva",
+  "slug": "barbearia-gilvan-silva",
+  "seg": "barbearia"
+ },
+ {
+  "nome": "Barbearia Tradicional Serra",
+  "slug": "barbearia-tradicional-serra",
+  "seg": "barbearia"
+ },
+ {
+  "nome": "BarberKinG",
+  "slug": "barberking",
+  "seg": "barbearia"
+ },
+ {
+  "nome": "Salão e Barbearia Junior",
+  "slug": "salao-e-barbearia-junior",
+  "seg": "barbearia"
+ },
+ {
+  "nome": "Território Barber Shop",
+  "slug": "territorio-barber-shop",
+  "seg": "barbearia"
+ },
+ {
+  "nome": "Oficina Mecânica Juliano",
+  "slug": "oficina-mecanica-juliano",
+  "seg": "oficina"
+ },
+ {
+  "nome": "Star Vidraçaria e Esquadria",
+  "slug": "star-vidracaria-e-esquadria",
+  "seg": "vidracaria"
+ },
+ {
+  "nome": "Vidraçaria Ribeiro",
+  "slug": "vidracaria-ribeiro",
+  "seg": "vidracaria"
+ },
+ {
+  "nome": "Marmoraria União Pai e Filho",
+  "slug": "marmoraria-uniao-pai-e-filho",
+  "seg": "marmoraria"
+ },
+ {
+  "nome": "GJ Marmoraria",
+  "slug": "gj-marmoraria",
+  "seg": "marmoraria"
+ }
+]
