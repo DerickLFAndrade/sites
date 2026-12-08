@@ -76,6 +76,25 @@ SEG = {
         "cta": "Pedir orçamento no WhatsApp",
         "msg": "Olá! Vi o site e gostaria de um orçamento.",
     },
+    "fonoaudiologia": {
+        "cor": "#7a5cc7", "fundo": "#faf8ff", "texto": "#2a2540", "card": "#ffffff",
+        "fonte": "'Quicksand', sans-serif", "fonte_url": "Quicksand:wght@600;700",
+        "hero": "photo-1516627145497-ae6968895b74",
+        "galeria": ["photo-1503676260728-1c00da094a0b", "photo-1503454537195-1dcabb73ffb9",
+                    "photo-1587654780291-39c9404d746b", "photo-1560785496-3c9d27877182"],
+        "slogan": "Fonoaudiologia com carinho, para cada fase da vida.",
+        "sobre": "Atendimento individualizado e acolhedor, com avaliação cuidadosa e um plano pensado para cada paciente. Trabalho próximo da família, para que a evolução continue também em casa.",
+        "servicos": [("🗣️", "Fala e linguagem", "Atraso de fala, trocas de sons e desenvolvimento da linguagem."),
+                     ("👶", "Fono infantil", "Estimulação precoce e acompanhamento do desenvolvimento."),
+                     ("📚", "Leitura e escrita", "Apoio nas dificuldades de aprendizagem."),
+                     ("🍼", "Motricidade orofacial", "Respiração, mastigação, deglutição e sucção."),
+                     ("🎤", "Voz", "Cuidado com a voz para quem fala ou canta muito."),
+                     ("📋", "Avaliação", "Avaliação completa e orientação à família.")],
+        "cta": "Agendar avaliação no WhatsApp",
+        "cta_tit": "Vamos conversar sobre o seu caso?",
+        "cta_txt": "Me chame no WhatsApp para tirar dúvidas ou agendar uma avaliação.",
+        "msg": "Olá! Vi o site e gostaria de agendar uma avaliação.",
+    },
 }
 
 EMPRESAS = [
@@ -100,6 +119,10 @@ EMPRESAS = [
      "end": "Av. Todos os Santos - Serra - ES"},
     {"nome": "GJ Marmoraria", "seg": "marmoraria", "tel": "27999496213", "nota": "5,0", "av": "15",
      "end": "R. Rio de Janeiro - Serra - ES", "sub": "Granitos, bancadas, pias e consertos"},
+    # Teste (WhatsApp Business da esposa do usuário) — sem nota no Google; só o bairro, sem rua/número
+    {"nome": "Fga. Ellen Rafaela", "seg": "fonoaudiologia", "tel": "27992913291",
+     "end": "Parque Residencial Laranjeiras, Serra - ES", "selo": "Atendimento com hora marcada",
+     "sub": "Fonoaudióloga · Atendimento com hora marcada no Parque Residencial Laranjeiras, Serra-ES"},
 ]
 
 AUTOR = "Derick"
@@ -128,6 +151,13 @@ def pagina(e):
         unidades = '<ul class="unid">' + "".join(f"<li>📍 {h(u)}</li>" for u in e["unidades"]) + "</ul>"
     ig = f' · <a href="https://instagram.com/{e["ig"]}" target="_blank">@{e["ig"]}</a>' if e.get("ig") else ""
     sub = h(e.get("sub", s["slogan"]))
+    if e.get("nota"):
+        badge = f"⭐ {e['nota']} no Google · {e['av']} avaliações"
+        nums = (f'<div class="nums"><div><b>{e["nota"]}★</b><span>nota no Google</span></div>'
+                f'<div><b>{e["av"]}</b><span>avaliações de clientes</span></div></div>')
+    else:
+        badge = "📅 " + h(e.get("selo", "Atendimento em Serra - ES"))
+        nums = ""
     return f"""<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -200,7 +230,7 @@ footer{{text-align:center;padding:30px;font-size:13px;opacity:.6}}
 
 <section class="hero">
  <div>
-  <span class="badge">⭐ {e['nota']} no Google · {e['av']} avaliações</span>
+  <span class="badge">{badge}</span>
   <h1>{nome}</h1>
   <p>{sub}</p>
   <a class="btn" href="{wa}" target="_blank">💬 {s['cta']}</a>
@@ -219,10 +249,7 @@ footer{{text-align:center;padding:30px;font-size:13px;opacity:.6}}
   <div>
    <h2>Sobre a {nome}</h2>
    <p>{h(s['sobre'])}</p>
-   <div class="nums">
-    <div><b>{e['nota']}★</b><span>nota no Google</span></div>
-    <div><b>{e['av']}</b><span>avaliações de clientes</span></div>
-   </div>
+   {nums}
   </div>
  </div>
 </section>
@@ -245,8 +272,8 @@ footer{{text-align:center;padding:30px;font-size:13px;opacity:.6}}
 </section>
 
 <section class="cta">
- <h2>Bora resolver isso hoje?</h2>
- <p>Chama a gente no WhatsApp e fale direto com a equipe.</p>
+ <h2>{h(s.get('cta_tit', 'Bora resolver isso hoje?'))}</h2>
+ <p>{h(s.get('cta_txt', 'Chama a gente no WhatsApp e fale direto com a equipe.'))}</p>
  <a class="btn" href="{wa}" target="_blank">💬 {s['cta']}</a>
 </section>
 
